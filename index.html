@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Front-end Developer — resume" />
+    <title>Front-end Developer — Resume</title>
+    <script>
+      // Ставимо тему й мову ще до запуску React, щоб сторінка не «блимала»
+      ;(function () {
+        var theme = localStorage.getItem('theme')
+        if (theme !== 'light' && theme !== 'dark') {
+          theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'
+        }
+        if (theme === 'dark') document.documentElement.classList.add('dark')
+
+        var lang = localStorage.getItem('lang')
+        if (lang !== 'uk' && lang !== 'en') {
+          lang = navigator.language.toLowerCase().indexOf('uk') === 0 ? 'uk' : 'en'
+        }
+        document.documentElement.lang = lang
+      })()
+    </script>
+  </head>
+  <body id="top">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

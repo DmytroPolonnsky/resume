@@ -1,0 +1,37 @@
+@import '@fontsource-variable/inter';
+@import 'tailwindcss';
+
+/* Темна тема вмикається класом "dark" на <html>, а не лише налаштуванням системи */
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: 'Inter Variable', system-ui, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+  /* Щоб липка шапка не закривала заголовок секції після переходу за посиланням */
+  scroll-padding-top: 5rem;
+}
+
+body {
+  @apply bg-white font-sans text-neutral-900 antialiased dark:bg-neutral-950 dark:text-neutral-100;
+}
+
+/* Чітка рамка фокусу для навігації з клавіатури */
+:focus-visible {
+  @apply outline-2 outline-offset-2 outline-teal-600 dark:outline-teal-300;
+}
+
+/* Якщо в системі ввімкнено «зменшити рух», вимикаємо плавні переходи */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
