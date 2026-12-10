@@ -1,4 +1,4 @@
-import { ArrowRight, Mail } from 'lucide-react'
+import { ArrowRight, Download, Mail } from 'lucide-react'
 import { heroButtons, profile, type Lang } from '../data'
 import { revealClasses, useReveal } from '../hooks/useReveal'
 
@@ -43,6 +43,15 @@ export default function Hero({ lang }: { lang: Lang }) {
             >
               {heroButtons.contacts[lang]}
               <Mail size={18} aria-hidden="true" />
+            </a>
+            {/* download: браузер зберігає файл, а не відкриває його. Файл тією мовою, що й сайт */}
+            <a
+              href={profile.cvFile[lang]}
+              download
+              className={`${buttonBase} border border-neutral-300 hover:border-neutral-900 dark:border-neutral-700 dark:hover:border-neutral-100`}
+            >
+              {heroButtons.cv[lang]}
+              <Download size={18} aria-hidden="true" />
             </a>
           </div>
         </div>

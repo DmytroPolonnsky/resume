@@ -3,7 +3,6 @@ import Hero from './sections/Hero'
 import About from './sections/About'
 import Skills from './sections/Skills'
 import Projects from './sections/Projects'
-import Education from './sections/Education'
 import Contacts from './sections/Contacts'
 import Footer from './components/Footer'
 import { useLanguage } from './hooks/useLanguage'
@@ -31,7 +30,6 @@ export default function App() {
         <About lang={lang} />
         <Skills lang={lang} />
         <Projects lang={lang} />
-        <Education lang={lang} />
         <Contacts lang={lang} />
       </main>
 

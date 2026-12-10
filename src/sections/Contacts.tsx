@@ -43,10 +43,9 @@ export default function Contacts({ lang }: { lang: Lang }) {
       <dl className="mt-12 max-w-4xl">
         {contacts.items.map((item) => (
           <div
-            key={item.label.en}
+            key={item.value}
             className="grid gap-1 border-t border-neutral-200 py-6 md:grid-cols-[12rem_1fr] md:gap-8 dark:border-neutral-800"
           >
-            <dt className="text-base text-neutral-500 dark:text-neutral-400">{item.label[lang]}</dt>
             <dd className="text-lg font-medium break-words md:text-xl">
               <ContactValue item={item} lang={lang} />
             </dd>
