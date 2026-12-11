@@ -169,7 +169,7 @@ export const contacts = {
         {label: {uk: 'Telegram', en: 'Telegram'}, value: 'Telegram', href: 'https://t.me/Dmytro_123okorok'},
         {
             label: {uk: 'Сайт-візитка', en: 'Business card'},
-            value: 'business-card-2d0.pages.dev',
+            value: 'Business Card',
             href: 'https://business-card-2d0.pages.dev/'
         },
     ] as ContactItem[],
