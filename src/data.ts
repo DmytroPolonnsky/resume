@@ -13,7 +13,7 @@ export const profile = {
     // Одне речення під посадою на головному екрані
     tagline: {
         uk: 'Створюю проєкти на React і TypeScript та шукаю команду.',
-        en: 'I build projects with React and TypeScript and I am looking for team.',
+        en: 'I build projects with React and TypeScript and I am looking for a team.',
     } as Text,
     // Фото лежить у папці public. Замініть файл на своє фото (квадратне, від 400×400)
     photo: '/photo-placeholder.svg',
@@ -124,8 +124,19 @@ export const projects: Project[] = [
         },
         tech: ['HTML', 'CSS', 'JS', 'TS', 'React', 'React Router', 'React Hook Form', 'Tailwind CSS', 'Firebase', 'Vite'],
         screenshot: '/screenshots/placeholder.svg',
-        demoUrl: '', // вставте посилання на демо
+        demoUrl: 'https://interview-prep-8oy.pages.dev/', // вставте посилання на демо
         codeUrl: 'https://github.com/DmytroPolonnsky/interview-prep', // вставте посилання на репозиторій
+    },
+    {
+        title: 'Business Card',
+        description: {
+            uk: 'Односторінковий сайт-візитка: коротко про мене, послуги та контакти. Є перемикач мови (українська / англійська) і світла та темна теми.',
+            en: 'A one-page business card website: a short intro, services and contacts. It has a language switch (Ukrainian / English) and light and dark themes.',
+        },
+        tech: ['HTML', 'CSS', 'TS', 'React', 'Tailwind CSS', 'Vite'],
+        screenshot: '/screenshots/placeholder.svg',
+        demoUrl: 'https://business-card-2d0.pages.dev/',
+        codeUrl: 'https://github.com/DmytroPolonnsky/business-card',
     },
 ]
 
@@ -153,9 +164,14 @@ export const contacts = {
         {
             label: {uk: 'LinkedIn', en: 'LinkedIn'},
             value: 'LinkedIn',
-            href: 'https://www.linkedin.com/in/dmytro-polonnsky-0281bb455 '
+            href: 'https://www.linkedin.com/in/dmytro-polonnsky-0281bb455'
         },
         {label: {uk: 'Telegram', en: 'Telegram'}, value: 'Telegram', href: 'https://t.me/Dmytro_123okorok'},
+        {
+            label: {uk: 'Сайт-візитка', en: 'Business card'},
+            value: 'business-card-2d0.pages.dev',
+            href: 'https://business-card-2d0.pages.dev/'
+        },
     ] as ContactItem[],
 }
 
